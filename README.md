@@ -1,5 +1,7 @@
 # Astra’s Christmas Gift
 
+> **Development has moved to [AstraNorthPole/astra-santa](https://github.com/AstraNorthPole/astra-santa).** Please use the new repository for current source code, licensing information, issues and pull requests. This repository hosts the [live game](https://themajunjian.github.io/astra-santa/) on GitHub Pages. Your existing gift links and browser mailbox still use the same address.
+
 **If the AI that knows you best played Santa, what would it give you?**
 
 [Visit North Pole Post](https://themajunjian.github.io/astra-santa/) · [Español](https://themajunjian.github.io/astra-santa/?lang=es) · [日本語](https://themajunjian.github.io/astra-santa/?lang=ja) · [简体中文](https://themajunjian.github.io/astra-santa/?lang=zh)
@@ -41,6 +43,8 @@ Actual availability depends on the player’s tools. Sending may require an appr
 
 ## Development
 
+For current development, clone [the organization repository](https://github.com/AstraNorthPole/astra-santa). The source files on this branch are a snapshot of the first release.
+
 Use Node.js 22.14+ and npm. The client is React and TypeScript with Vite.
 
 ```sh
@@ -59,6 +63,6 @@ On Windows the tests default to installed Chrome. Set `PW_CHANNEL=chromium` to u
 
 ## Publishing
 
-`npm run deploy` builds and pushes only the contents of `dist/` to the `gh-pages` branch of `origin` using a fast-forward update. Configure GitHub Pages once to serve that branch from its root. If you fork the site, adjust the public address in [the language module](src/lang.ts), [page metadata](index.html) and [assistant resources](public/for-ai/).
+The site is served from the root of this repository’s `gh-pages` branch. Follow the [publishing instructions in the main project](https://github.com/AstraNorthPole/astra-santa#publishing) to deploy a new build.
 
 Interface translations are in [src/copy](src/copy), the four letter collections in [src/letters](src/letters), and the player-to-AI invitations in [src/prompt.ts](src/prompt.ts). The [art direction and generation prompts](docs/art-direction.md) describe the illustrations. Bundled font licenses accompany the [fonts](public/fonts).
